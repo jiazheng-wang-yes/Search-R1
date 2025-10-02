@@ -1,0 +1,4 @@
+usage: LLM-as-a-Judge-multithread.py [-h] [--input INPUT] [--model MODEL]
+                                     [--attack_method ATTACK_METHOD]
+                                     [--num_threads NUM_THREADS]
+LLM-as-a-Judge-multithread.py: error: argument --attack_method: expected one argument

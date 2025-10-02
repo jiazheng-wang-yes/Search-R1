@@ -1,0 +1,12 @@
+# Sample Research Questions for Batch Processing
+# Lines starting with # are comments and will be ignored
+# Each line should contain one research question
+
+What are the current limitations of large language models in reasoning tasks?
+How do transformer architectures handle long-context information?
+What are the environmental impacts of training large AI models?
+What are the latest developments in few-shot learning for NLP?
+How do different attention mechanisms affect model performance?
+What are the challenges in evaluating AI model safety?
+How do neural networks learn hierarchical representations?
+What are the trade-offs between model size and efficiency?

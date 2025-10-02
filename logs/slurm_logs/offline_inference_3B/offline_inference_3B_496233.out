@@ -1,0 +1,12 @@
+=== SearchR1 Offline Inference ===
+Input file: /net/scratch/jiazhengw/Search-R1/data/hotpot_qa/qa_pairs_subset_50.json
+Output file: /net/scratch/jiazhengw/Search-R1/data/hotpot_qa/clean_corpus/output_PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-32b-em-grpo-v0.3.json
+Model: PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-32b-em-grpo-v0.3
+Index path: /net/scratch/jiazhengw/Search-R1/data/hotpot_qa/clean_corpus/e5_Flat.index
+Corpus path: /net/scratch/jiazhengw/Search-R1/data/hotpot_qa/clean_corpus/wiki-18.jsonl
+Retriever: e5 (intfloat/e5-base-v2)
+Top-K: 3
+
+Starting offline inference...
+Using device: cuda
+Loading model: PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-32b-em-grpo-v0.3

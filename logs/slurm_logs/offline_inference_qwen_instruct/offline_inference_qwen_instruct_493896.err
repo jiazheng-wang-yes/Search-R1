@@ -1,0 +1,116 @@
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:36<04:15, 36.47s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [01:16<03:51, 38.62s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [01:49<03:00, 36.06s/it]Loading checkpoint shards:  50%|█████     | 4/8 [02:28<02:29, 37.27s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [03:06<01:52, 37.61s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [03:42<01:14, 37.05s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [04:21<00:37, 37.39s/it]Loading checkpoint shards: 100%|██████████| 8/8 [04:37<00:00, 30.69s/it]Loading checkpoint shards: 100%|██████████| 8/8 [04:37<00:00, 34.67s/it]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00,  2.41it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00,  2.41it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 130.61it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 132.87it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 132.74it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.27it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 132.83it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 74.16it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 129.36it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 130.21it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.02it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.64it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.44it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.41it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.25it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.38it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 126.27it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 129.54it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.39it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 128.00it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 128.45it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 128.36it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 130.25it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.24it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 128.49it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 132.79it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 127.29it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 129.50it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.44it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.37it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 132.39it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.77it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.57it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.87it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.71it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.74it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.93it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 130.80it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.45it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.66it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.85it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.75it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.69it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.33it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.08it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 127.68it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.47it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.38it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.74it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.38it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.28it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.89it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 130.76it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.77it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 130.89it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.95it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 132.64it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.06it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.78it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.64it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.52it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.57it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.16it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.36it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.54it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 130.47it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.99it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.53it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.75it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.55it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.61it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.93it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.34it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.24it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.73it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.60it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.88it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.73it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.74it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.35it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.42it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 128.72it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 130.24it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.32it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.46it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.73it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.98it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.05it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.54it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.49it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.62it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.67it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.69it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 131.98it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.83it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.74it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.77it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.30it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.83it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.47it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.37it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.97it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.93it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.33it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.07it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.03it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 129.61it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.26it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.73it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 133.55it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 135.07it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 131.30it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.46it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.54it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 129.89it/s]
+Retrieval process:   0%|          | 0/1 [00:00<?, ?it/s]Retrieval process: 100%|██████████| 1/1 [00:00<00:00, 134.46it/s]

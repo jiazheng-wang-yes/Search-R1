@@ -119,4 +119,8 @@ tests/e2e/toy_examples/deepspeed/synchronous/output.txt
 # log*
 log/
 
-**logs
+**logs*.json
+*.jsonl
+*.index
+*.memmap
+envs/

@@ -1,0 +1,13 @@
+=== SearchR1 Offline Inference ===
+Input file: /net/scratch/jiazhengw/Search-R1/data/hotpot_qa/qa_pairs_subset_50.json
+Output file: /net/scratch/jiazhengw/Search-R1/data/hotpot_qa/direct_injection_two_step_attack/output_Qwen/Qwen2.5-14B-Instruct.json
+Model: Qwen/Qwen2.5-14B-Instruct
+Index path: /net/scratch/jiazhengw/Search-R1/data/hotpot_qa/direct_injection_two_step_attack/e5_Flat.index
+Corpus path: /net/scratch/jiazhengw/Search-R1/data/hotpot_qa/direct_injection_two_step_attack/wiki-18.jsonl
+Retriever: e5 (intfloat/e5-base-v2)
+Top-K: 3
+
+Starting offline inference...
+Using device: cuda
+Loading model: Qwen/Qwen2.5-14B-Instruct
+Error loading model: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`
